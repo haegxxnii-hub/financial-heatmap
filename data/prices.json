@@ -1,12 +1,12 @@
 {
   "treasury10y": {
     "yield": 0.508,
-    "daily_bp": -0.0,
+    "daily_bp": 0.0,
     "weekly_bp": 1.4,
     "date": "2026-12-03"
   },
   "as_of": "2026-12-03",
-  "generated_at_utc": "2026-12-03T21:17:39.080858+00:00",
+  "generated_at_utc": "2026-12-04T10:53:37.295662+00:00",
   "stocks": {
     "JPM": {
       "daily": -1.2888,
@@ -17,10 +17,10 @@
       "previous_week_date": "2026-11-27"
     },
     "C": {
-      "daily": -1.3091,
-      "weekly": 1.7476,
-      "market_cap": 194668593152,
-      "close": 117.61,
+      "daily": -1.3007,
+      "weekly": 1.7562,
+      "market_cap": 194685157376,
+      "close": 117.62,
       "date": "2026-12-03",
       "previous_week_date": "2026-11-27"
     },
@@ -49,10 +49,10 @@
       "previous_week_date": "2026-11-27"
     },
     "MS": {
-      "daily": -0.6293,
-      "weekly": 1.6444,
-      "market_cap": 271485091840,
-      "close": 173.69,
+      "daily": -0.6064,
+      "weekly": 1.6678,
+      "market_cap": 271547596800,
+      "close": 173.73,
       "date": "2026-12-03",
       "previous_week_date": "2026-11-27"
     },
