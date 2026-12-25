@@ -1,107 +1,107 @@
 {
   "treasury10y": {
     "yield": 0.503,
-    "daily_bp": 0.17,
+    "daily_bp": 0.0,
     "weekly_bp": 0.49,
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
-  "as_of": "2026-12-22",
-  "generated_at_utc": "2026-12-24T02:09:43.375028+00:00",
+  "as_of": "2026-12-23",
+  "generated_at_utc": "2026-12-25T02:03:28.951695+00:00",
   "stocks": {
     "JPM": {
-      "daily": 0.5132,
-      "weekly": 1.0748,
-      "market_cap": 820556791808,
-      "close": 307.5,
-      "date": "2026-12-22",
+      "daily": 0.4845,
+      "weekly": 1.5646,
+      "market_cap": 827222392832,
+      "close": 308.99,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "C": {
-      "daily": -0.1988,
-      "weekly": -0.0091,
-      "market_cap": 184522194944,
-      "close": 110.43,
-      "date": "2026-12-22",
+      "daily": 0.9508,
+      "weekly": 0.9417,
+      "market_cap": 185747046400,
+      "close": 111.48,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "BAC": {
-      "daily": -0.7889,
-      "weekly": -0.0644,
-      "market_cap": 323550806016,
-      "close": 46.53,
-      "date": "2026-12-22",
+      "daily": 0.7737,
+      "weekly": 0.7088,
+      "market_cap": 327414939648,
+      "close": 46.89,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "WFC": {
-      "daily": 0.0639,
-      "weekly": -0.1275,
-      "market_cap": 238376943616,
-      "close": 78.3,
-      "date": "2026-12-22",
+      "daily": 1.4176,
+      "weekly": 1.2883,
+      "market_cap": 239667724288,
+      "close": 79.41,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "GS": {
-      "daily": -1.1234,
-      "weekly": -1.3902,
-      "market_cap": 235250139136,
-      "close": 811.48,
-      "date": "2026-12-22",
+      "daily": 0.5089,
+      "weekly": -0.8883,
+      "market_cap": 236282740736,
+      "close": 815.61,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "MS": {
-      "daily": -0.6591,
-      "weekly": -0.5469,
-      "market_cap": 262153715712,
-      "close": 167.29,
-      "date": "2026-12-22",
+      "daily": 0.257,
+      "weekly": -0.2913,
+      "market_cap": 263622983680,
+      "close": 167.72,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "BLK": {
-      "daily": 0.0689,
-      "weekly": 1.1082,
-      "market_cap": 174455226368,
-      "close": 1118.5699,
-      "date": "2026-12-22",
+      "daily": 0.9968,
+      "weekly": 2.116,
+      "market_cap": 176356179968,
+      "close": 1129.72,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "V": {
-      "daily": 1.3913,
-      "weekly": 2.4544,
-      "market_cap": 821708521472,
-      "close": 438.72,
-      "date": "2026-12-22",
+      "daily": 0.465,
+      "weekly": 2.9308,
+      "market_cap": 834106097664,
+      "close": 440.76,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "MA": {
-      "daily": 1.6525,
-      "weekly": 2.303,
-      "market_cap": 586623877120,
-      "close": 669.88,
-      "date": "2026-12-22",
+      "daily": 0.521,
+      "weekly": 2.836,
+      "market_cap": 597182513152,
+      "close": 673.37,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "AXP": {
-      "daily": 0.2537,
-      "weekly": -0.6386,
-      "market_cap": 202868801536,
-      "close": 300.29,
-      "date": "2026-12-22",
+      "daily": 0.7493,
+      "weekly": 0.1059,
+      "market_cap": 205631471616,
+      "close": 302.54,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "HOOD": {
-      "daily": 0.3464,
-      "weekly": 2.9669,
-      "market_cap": 68221218816,
-      "close": 75.31,
-      "date": "2026-12-22",
+      "daily": 0.5975,
+      "weekly": 3.5822,
+      "market_cap": 69013651456,
+      "close": 75.76,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     },
     "COIN": {
-      "daily": 0.2582,
-      "weekly": 3.6404,
-      "market_cap": 26007711744,
-      "close": 97.08,
-      "date": "2026-12-22",
+      "daily": 1.1846,
+      "weekly": 4.8682,
+      "market_cap": 26931736576,
+      "close": 98.23,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     }
   },
@@ -111,11 +111,11 @@
       "weekly": null
     },
     "XLF": {
-      "daily": 0.5459,
-      "weekly": 0.6192,
+      "daily": 0.4887,
+      "weekly": 1.1109,
       "market_cap": null,
-      "close": 55.25,
-      "date": "2026-12-22",
+      "close": 55.52,
+      "date": "2026-12-23",
       "previous_week_date": "2026-12-18"
     }
   }
